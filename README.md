@@ -21,3 +21,7 @@ Cada asistencia nueva contiene: asignatura (string), monitor (string), estudiant
 No se crean materias de ejemplo ni se sobrescriben documentos existentes. La única escritura ocurre al enviar el formulario. No se incluye autenticación ni se modifican las reglas: el Firebase existente debe permitir las lecturas y escrituras necesarias.
 
 La relación entre colecciones usa asignatura y monitor porque no se especificó un ID de materia en asistencias. Materias con la misma pareja de valores compartirán el listado. Para esta base se escucha la colección de asistencias y se filtra en el cliente.
+
+## Navegación
+
+React Router utiliza Link para abrir `/materias/:materiaId/asistentes`. La página carga la materia por ID y escucha únicamente las asistencias de su asignatura y monitor. Incluye un enlace de regreso y estados de carga, error y materia no encontrada. Al desplegar, el servidor debe redirigir las rutas de la aplicación a index.html para permitir enlaces directos.
