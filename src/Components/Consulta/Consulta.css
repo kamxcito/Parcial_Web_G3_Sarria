@@ -172,3 +172,9 @@ tbody tr:hover {
     grid-template-columns: 1fr;
   }
 }
+.subject-link { display: flex; gap: .8rem; align-items: center; width: 100%; padding: 1rem; background: white; color: var(--ink); text-align: left; text-decoration: none; transition: background .2s; }
+.subject-link:hover { background: #edf8f5; }
+.subject-link:focus-visible { outline-offset: -4px; }
+.attendance-page { padding-top: 2rem; }
+.back-link { display: inline-block; margin-bottom: 1.5rem; color: var(--accent); font-weight: 600; text-underline-offset: 4px; }
+.attendance-panel { margin-top: 1.5rem; padding: 1.8rem; background: white; border: 1px solid var(--line); border-radius: 18px; }
