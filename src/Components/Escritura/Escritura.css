@@ -1,0 +1,93 @@
+﻿.escritura fieldset {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.escritura label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #354a60;
+  margin-bottom: 0.4rem;
+}
+.escritura input,
+.escritura select {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0.75rem 0.85rem;
+  margin-bottom: 1.1rem;
+  border: 1px solid #d6e0e9;
+  border-radius: 9px;
+  background: #fafbfd;
+  color: var(--ink);
+  font-size: 0.9rem;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+  color-scheme: light;
+}
+.escritura input::placeholder {
+  color: #7d8b9b;
+}
+.escritura select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235c7185' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  padding-right: 2.5rem;
+}
+.escritura input:hover,
+.escritura select:hover {
+  border-color: #93b9bc;
+}
+.escritura input:focus,
+.escritura select:focus {
+  outline: none;
+  border-color: #087f79;
+  background-color: white;
+  box-shadow: 0 0 0 3px #087f7915;
+}
+.escritura input:disabled,
+.escritura select:disabled {
+  background-color: #f0f3f6;
+  color: #718195;
+}
+.escritura button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 0.25rem;
+  padding: 0.8rem 1rem;
+  border: 0;
+  border-radius: 9px;
+  background: #087f79;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px #087f791c;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.escritura button:hover:not(:disabled) {
+  background: #06655f;
+  transform: translateY(-1px);
+}
+.escritura button:active:not(:disabled) {
+  transform: translateY(0);
+}
+.form-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #687c8d;
+  margin: 0.85rem 0 0;
+}
+.success-message {
+  background: #e9f7f1;
+  border: 1px solid #bde4d2;
+  color: #126246;
+  padding: 0.85rem 1rem;
+  border-radius: 9px;
+}

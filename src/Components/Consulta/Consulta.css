@@ -1,0 +1,174 @@
+﻿.materias {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+.materias li {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.materias li:has(button[aria-pressed="true"]) {
+  border-color: #70bdb1;
+  box-shadow: 0 0 0 2px #087f790a;
+}
+.materias button {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  width: 100%;
+  padding: 1rem;
+  border: 0;
+  background: white;
+  color: var(--ink);
+  text-align: left;
+  transition: background 0.2s;
+}
+.materias button:hover {
+  background: #f4f9fa;
+}
+.materias button[aria-pressed="true"] {
+  background: #edf8f5;
+}
+.subject-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 44px;
+  border-radius: 10px;
+  color: #087f79;
+  background: #e7f4f1;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.15rem;
+}
+.subject-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.subject-heading strong {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.subject-heading > span {
+  font-size: 0.8rem;
+  color: #5d7285;
+}
+.selection-label {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #08766d;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 6px;
+  background: #f0f7f5;
+}
+.materias dl {
+  margin: 0;
+  padding: 0.8rem 1rem 1rem;
+  border-top: 1px solid #edf1f5;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1rem;
+}
+.materias dl div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.materias dt {
+  font-size: 0.75rem;
+  color: #687c8d;
+  text-transform: capitalize;
+  margin-bottom: 0.15rem;
+}
+.materias dd {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #354a60;
+}
+.selection-empty {
+  text-align: center;
+  padding: 2.3rem 1rem 1rem;
+  color: #62768b;
+}
+.selection-empty > span {
+  color: #87aaa9;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+.selection-empty p {
+  margin: 0.8rem 0 0.15rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #405a6f;
+}
+.selection-empty small {
+  font-size: 0.8rem;
+}
+.asistentes {
+  margin-top: 1.75rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+}
+.asistentes h3 {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+}
+.asistentes > p {
+  font-size: 0.9rem;
+  color: #617287;
+}
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.8rem;
+}
+caption {
+  text-align: left;
+  padding: 0.6rem 0 1rem;
+  color: #617287;
+  font-size: 0.8rem;
+}
+th {
+  background: #edf3f6;
+  color: #4b6277;
+  font-weight: 600;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+tbody tr:nth-child(even) {
+  background: #fafcfd;
+}
+tbody tr:hover {
+  background: #eff8f5;
+}
+@media (max-width: 1000px) and (min-width: 761px), (max-width: 420px) {
+  .selection-label {
+    display: none;
+  }
+  .materias dl {
+    grid-template-columns: 1fr;
+  }
+}
